@@ -11,7 +11,7 @@ Ms Pac Man is.....
 
 ###Members
 * Arnau Morgado: [Github/ArnauMorgado](https://github.com/morgadoCV)
-* * Hola
++ Hola
 * Elliot Jimenez: [Github/ElliotJimenez](https://github.com/elliotjb)
 * Albert Llopart: [Github/AlbertLlopart](https://github.com/albertllopart)
 * Gerard Gil: [Github/GerardGil](https://github.com/Gerard346)
