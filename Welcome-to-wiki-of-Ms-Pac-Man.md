@@ -1,1 +1,6 @@
-Welcome to the Ms-Pac-Man wiki!
+#Ms Pac Man wiki!
+
+
+
+###Index
+:D
