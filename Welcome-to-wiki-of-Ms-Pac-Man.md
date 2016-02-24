@@ -10,12 +10,16 @@ Ms Pac Man is.....
 
 
 ###Members
-* Arnau Morgado: [Github/ArnauMorgado](https://github.com/morgadoCV)
-+ Hola
-* Elliot Jimenez: [Github/ElliotJimenez](https://github.com/elliotjb)
-* Albert Llopart: [Github/AlbertLlopart](https://github.com/albertllopart)
-* Gerard Gil: [Github/GerardGil](https://github.com/Gerard346)
-* Alfonso Sanchez: [Github/AlfonsoSanchez](https://github.com/AlfonsoSanchez)
+* Arnau Morgado: QA
+  - [Github/ArnauMorgado](https://github.com/morgadoCV)
+* Elliot Jimenez: Management
+  - [Github/ElliotJimenez](https://github.com/elliotjb)
+* Albert Llopart: Programmer
+  - [Github/AlbertLlopart](https://github.com/albertllopart)
+* Gerard Gil: Programmer
+  - [Github/GerardGil](https://github.com/Gerard346)
+* Alfonso Sanchez: Artist
+  - [Github/AlfonsoSanchez](https://github.com/AlfonsoSanchez)
 
 ###Index
 :D
