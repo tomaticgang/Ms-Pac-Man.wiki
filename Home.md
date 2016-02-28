@@ -3,8 +3,13 @@
 
 ![](http://arcarc.xmission.com/Arcade%20by%20Title/Ms%20Pacman/MsPac_mini_(caberet).jpg)
 
-Ms. Pac Man is.....
 
+##What is Tomàtic Gang?
+
+Hello everyone, we are a group of students from the UPC university (affiliated center CITM).
+Our goal is to make a tribute to the famous game Ms. Pac Man, for it will create an imitation thereof.
+
+###What is Ms. Pac Man?
 
 
 ###Members
