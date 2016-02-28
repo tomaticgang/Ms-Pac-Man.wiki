@@ -27,6 +27,6 @@ Ms. Pac-Man is an arcade video game from the Golden Age. It was produced by Illi
 
 ###Index
 - Bla
-- Bla
+- [General Analysis](https://github.com/tomaticgang/Ms-Pac-Man/wiki/General-analysis)
 - Bla
 - Bla
