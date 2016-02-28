@@ -7,11 +7,11 @@
 ##What is Tomàtic Gang?
 
 Hello everyone, we are a group of students from the UPC university (affiliated center CITM).
-Our goal is to make a tribute to the famous game Ms. Pac Man, for it will create an imitation thereof.
+Our goal is to make a tribute to that iconic 80s game called Ms. Pac Man, for it will create an imitation thereof.
 
 ###What is Ms. Pac Man?
 
-Ms. Pac-Man is an arcade video game from the Golden Age. It was produced by Illinois-based Bally/Midway Manufacturing corporation, the North American publisher of Pac-Man. Ms. Pac-Man was released in North America in January 1982, and is one of the most popular arcade video games of all time. This popularity led to its adoption as an official title by Namco, the creator of Pac-Man, which was released in the United States in late 1980. Ms Pac-Man introduced a female protagonist, new maze designs, and several other improved gameplay changes over the original Pac-Man. Ms Pac-Man became the most successful American-produced arcade game, selling 115,000 arcade cabinets. [Wikipedia - MsPacMan](https://en.wikipedia.org/wiki/Ms._Pac-Man)
+Ms. Pac-Man is an arcade video game from the Golden Age. It was produced by Illinois-based Bally/Midway Manufacturing corporation, the North American publisher of Pac-Man. Ms. Pac-Man was released in North America in January 1982, and is one of the most popular arcade video games of all time. This popularity led to its adoption as an official title by Namco, the creator of Pac-Man, which was released in the United States in late 1980. Ms Pac-Man introduced the first female protagonist of videogames, new maze designs, and several other improved gameplay changes over the original Pac-Man. Ms Pac-Man became the most successful American-produced arcade game, selling 115,000 arcade cabinets. [Wikipedia - MsPacMan](https://en.wikipedia.org/wiki/Ms._Pac-Man)
 
 ###Members
 * Arnau Morgado: QA
