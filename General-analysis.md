@@ -1,11 +1,13 @@
-##From where do we come?
+##History
+
+###From where do we come?
 
 It all started with Puck-Man, in 1979 Namco notices they had a big success with their release of Puck-Man in Japan, but the “arcade king” from Japan couldn’t distribute in North  America, so Midway landed the license for the United States.
 Because there were a lot of pranksters that could easy altered the “P” in Puck-Man changing it to an “F”, Midway changed the name to Pac-Man. 
 During 1980, Midway (Bally-Midway at the time) saw huge success in both the arcades and sub-licensing Pac-Man like home console games, toys, t-shirts and even a cartoon.
 But by 1982 Midway wanted a new hit game. Instead of waiting to an official license of Pac-Man sequel, Midway decided to expand the franchise on their own.
 
-##General Computer Corporation.
+###General Computer Corporation.
 
 Since the early years of videogames, modding has been popular. 
 Modding is the act of taking an existing game and adding to it a modifying. Sometimes the mod can change it completely, even though the game keeps using same systems and tech.
@@ -13,7 +15,7 @@ As arcade games gain popularity there were a lot of illegal business practices g
 General Computer Corporation Started making money from selling mod-kits to arcades. The mod-kit allowed the arcade to showcase the game as a new title without having to buy an all-new game.
 After their first mod-kit release, a mod of Missile Command, GCC was sued by Atari, that wanted them to develop original games, however before start working for Atari, General Computer Corporation had one more mod, Crazy Otto.
 
-##Crazy Otto.
+###Crazy Otto.
 
 Crazy Otto was a mod of ac-Man that gave him a pair of legs, and added ears and feet to the Ghosts and featured four different mazes, two of them had multiple warp tunnels.
 As part of their contract with Atari, General Computer Corporation could not sell unauthorized mod-kits, so they showed Crazy Otto to Midway as what could be a sequel to Pac-Man. Since Midway had the license, General Computer figured that it was the way to do the mod “official”.
@@ -21,17 +23,17 @@ Midway liked the game, but made some changes to meet the market demand. They Kep
 Crazy Otto was 	too different than Pac-Man to be considered swquel, so they lopped them off and replaced the limbs with a bow and added eyelashes, making Otto into what we know now as Ms. Pac-Man.
 The only problem was, Midway didn’t have Namco’s permission.
 
-##The first female Video Game Protagonist.
+###The first female Video Game Protagonist.
 
 Immediately after its release(January 13, 1982), Ms. Pac-Man was a success. It have everything that fans enjoyed about Pac-Man, but it was also the first female playable character in arcade games. Both women and men enjoyed playing Ms. Ac-Man, and soon become as iconic as Pac-Man himself.
 After this success, Midway continued to churn out more unauthorized sequels of Pac-Man; Baby Pac-Man, Pac-Man Plus and a pinball called Jr. Pac-Man, but none of them reached the popularity of Ms. Pac-Man.
 
-##Namco.
+###Namco.
 
 Once Namco found out this unofficial Pac-Man sequels, Midway was forced to give the rights to them including Ms. Pac-Man.
 Due to the popularity of the game, Namco kept Ms. Pac-Man going on making her an official game.
 
-##Differences between Pac-Man and Ms. Pac-Man.
+###Differences between Pac-Man and Ms. Pac-Man.
 Differences from the original Pac-Man:
 - Ms. Pac-Man has four different mazes that appear in different colors schemes.
 - Three of the mazes (1st, 2nd,4th) have two sets of tunnels, the original Pac-Man only has one.
@@ -44,7 +46,7 @@ Differences from the original Pac-Man:
 - The sound effects are different.
 - It can’t be played after level 255 because of the same bug than the original Pac-Man. However Ms. Pac-Man has more bugs that cause it to crush or make it unplayable much before level 256, making impossible to play the game until round 256 without an emulator.
 
-##Ports.
+###Ports.
 Versions of Ms. Pac-Man:
 - A Mini-Arcade tabletop version of Ms. Pac-Man was released in 1983 by Coleco.
 - Atari 2600, Atari 5200, Atari 7800, Commodore VIC-20, Commodore 64, ZX Spectrum, IBM PC, Apple II, and Texas Instruments TI-99/4A also have their own versions.
@@ -54,7 +56,7 @@ Versions of Ms. Pac-Man:
 - You can find the game at AppStore and GooglePlay.
 - It was also included as downloadable content in Pac-Man Museum for PlayStation 3, Windows and Xbox 360.
 
-##Best players.
+###Best players.
 
 Chris Ayra is considered the best Pacman & Ms.Pacman player in the world. He currently has the fastest Perfect Pacman Game of 3,333,360pts in 3hours plus time as well as having the world’s Ms.Pacman record of 920, 000 plus points also.
 
@@ -77,7 +79,7 @@ The some of the best Ms.Pacman Players in the World from the TG scoreboard site:
 6- 74.011% 681,130 Tom Asaki R 
 7- 70.173% 645,810 Abner Ashman R
 
-##Narrative History of Ms. Pac-Man.
+###Narrative History of Ms. Pac-Man.
 
 Ms. Pac-Man has three intermissions where you can see:
 
@@ -95,7 +97,7 @@ Pac-Man and Ms. Pac-Man gradually wait for a stork, who flies overhead with a li
 
 
 
-##Biblio.
+###Biblio.
 All checked between (02/25/16-02/28/16).
 http://classicgames.about.com/od/arcadegames/p/Pac-Man-The-Most-Important-Video-Game-Of-All-Time.htm
 http://classicgames.about.com/od/history/tp/GhostMonstersAutopsy.htm
