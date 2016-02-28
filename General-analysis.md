@@ -62,22 +62,22 @@ Chris Ayra is considered the best Pacman & Ms.Pacman player in the world. He cur
 
 Some of the greatest Pacman players in the World from the TG scoreboard site:
 
-1- 100.000% 3,333,360 Chris Ayra V 
-1- 100.000% 3,333,360 Billy Mitchell V 
-1- 100.000% 3,333,360 Rick Fothergill V 
-2- 95.920% 3,197,360 Tim Balderamos R 
-3- 94.659% 3,155,320 Patrice Corbell R 
-4- 94.475% 3,149,210 Frank Breneman R 
+1- 100.000% 3,333,360 Chris Ayra V.
+1- 100.000% 3,333,360 Billy Mitchell V.
+1- 100.000% 3,333,360 Rick Fothergill V.
+2- 95.920% 3,197,360 Tim Balderamos R.
+3- 94.659% 3,155,320 Patrice Corbell R. 
+4- 94.475% 3,149,210 Frank Breneman R.
 
 The some of the best Ms.Pacman Players in the World from the TG scoreboard site:
 
-1- 100.000% 920,310 Chris Ayra V  
-2- 98.956% 910,700 Darren Harris R 
-3- 98.918% 910,350 Rick Fothergill R 
-4- 76.448% 703,560 Billy Mitchell R 
-5- 74.122% 682,150 Neil Chapman R 
-6- 74.011% 681,130 Tom Asaki R 
-7- 70.173% 645,810 Abner Ashman R
+1- 100.000% 920,310 Chris Ayra V.
+2- 98.956% 910,700 Darren Harris R.
+3- 98.918% 910,350 Rick Fothergill R.
+4- 76.448% 703,560 Billy Mitchell R.
+5- 74.122% 682,150 Neil Chapman R.
+6- 74.011% 681,130 Tom Asaki R.
+7- 70.173% 645,810 Abner Ashman R.
 
 ###Narrative History of Ms. Pac-Man.
 
