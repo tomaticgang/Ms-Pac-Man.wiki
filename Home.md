@@ -7,7 +7,7 @@
 ##What is Tomàtic Gang?
 
 Hello everyone, we are a group of students from the UPC university (affiliated center CITM).
-Our goal is to make a tribute to that iconic 80s game called Ms. Pac Man, for it will create an imitation thereof.
+Our goal is to make a tribute to that iconic 80s game called Ms. Pac Man, so we will create our own version of it.
 
 ###What is Ms. Pac Man?
 
