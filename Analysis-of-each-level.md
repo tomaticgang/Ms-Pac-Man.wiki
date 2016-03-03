@@ -21,3 +21,5 @@ This maze will appear on the 18th, 19th, 20th and 21th levels of the game. At le
 
 
 From now on the only mazes playable will be Maze 3 (Normal and Pink version) and Maze 4 (Normal and Pink version) alternating every 4 levels (4 levels based on Maze 3, 4 based on Maze 4, 4 based on Maze 3 Pink version and 4 based on Maze 4 Pink version). Special pellets will only force ghosts to change direction.
+
+Note: You can check all mazes on the sprites Page.
