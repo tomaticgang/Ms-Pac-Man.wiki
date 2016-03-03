@@ -6,3 +6,5 @@
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Sprites-Artlevel/Nivel2final.jpg)
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Sprites-Artlevel/nivel3final.jpg)
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Sprites-Artlevel/nivel4final.jpg)
+## All sprites
+![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Sprites-Artlevel/21043.png)
