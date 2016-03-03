@@ -6,30 +6,30 @@ Ms. Pac-Man genre is an arcade game where you go throght different mazes, where 
 
 ###From where do we come?
 
-It all started with Puck-Man, in 1979 Namco notices they had a big success with their release of Puck-Man in Japan, but the “arcade king” from Japan couldn’t distribute in North  America, so Midway landed the license for the United States.
-Because there were a lot of pranksters that could easy altered the “P” in Puck-Man changing it to an “F”, Midway changed the name to Pac-Man. 
+It all started with Puck-Man, in 1979 Namco noticed they had had a big success with their release of Puck-Man in Japan, but the “arcade king” from Japan couldn’t distribute in North  America, so Midway landed the license for the United States.
+English speakers were likely to make language jokes with the word Puck-Man (Fuck-Man) so Midway changed the name to Pac-Man. 
 During 1980, Midway (Bally-Midway at the time) saw huge success in both the arcades and sub-licensing Pac-Man like home console games, toys, t-shirts and even a cartoon.
-But by 1982 Midway wanted a new hit game. Instead of waiting to an official license of Pac-Man sequel, Midway decided to expand the franchise on their own.
+But by 1982 Midway wanted a new hit game. Instead of waiting for an official license of a Pac-Man sequel, Midway decided to expand the franchise on their own.
 
 ###General Computer Corporation.
 
 Since the early years of videogames, modding has been popular. 
-Modding is the act of taking an existing game and adding to it a modifying. Sometimes the mod can change it completely, even though the game keeps using same systems and tech.
-As arcade games gain popularity there were a lot of illegal business practices going on. Some companies cloned existing games and sold them under similar titles, while other companies modded them to create a slightly different game.
+Modding is the act of taking an existing game and adding if some modifications. Sometimes the mod can change it completely, even though the game keeps using same systems and tech.
+As arcade games gain popularity there were a lot of illegal business practices going on. Some companies cloned existing games and sold them under similar titles, while other companies modded them to create slightly different games.
 General Computer Corporation Started making money from selling mod-kits to arcades. The mod-kit allowed the arcade to showcase the game as a new title without having to buy an all-new game.
-After their first mod-kit release, a mod of Missile Command, GCC was sued by Atari, that wanted them to develop original games, however before start working for Atari, General Computer Corporation had one more mod, Crazy Otto.
+After their first mod-kit release, a mod of Missile Command, GCC was sued by Atari, that wanted them to develop original games, however before they started working for Atari, General Computer Corporation had one more mod, Crazy Otto.
 
 ###Crazy Otto.
 
-Crazy Otto was a mod of ac-Man that gave him a pair of legs, and added ears and feet to the Ghosts and featured four different mazes, two of them had multiple warp tunnels.
+Crazy Otto was a mod of Pac-Man that gave him a pair of legs, and added ears and feet to the Ghosts and featured four different mazes, two of them had multiple warp tunnels.
 As part of their contract with Atari, General Computer Corporation could not sell unauthorized mod-kits, so they showed Crazy Otto to Midway as what could be a sequel to Pac-Man. Since Midway had the license, General Computer figured that it was the way to do the mod “official”.
 Midway liked the game, but made some changes to meet the market demand. They Kept the ghosts graphics the same, but changed the name of the orange ghost from Clyde to Sue, and took advantage of the new maze designs.
-Crazy Otto was 	too different than Pac-Man to be considered swquel, so they lopped them off and replaced the limbs with a bow and added eyelashes, making Otto into what we know now as Ms. Pac-Man.
-The only problem was, Midway didn’t have Namco’s permission.
+Crazy Otto was too different than Pac-Man to be considered sequel, so they lopped them off and replaced the limbs with a bow and added eyelashes, making Otto into what we know now as Ms. Pac-Man.
+The only problem was that Midway didn’t have Namco’s permission.
 
 ###The first female Video Game Protagonist.
 
-Immediately after its release(January 13, 1982), Ms. Pac-Man was a success. It have everything that fans enjoyed about Pac-Man, but it was also the first female playable character in arcade games. Both women and men enjoyed playing Ms. Ac-Man, and soon become as iconic as Pac-Man himself.
+Immediately after its release(January 13, 1982), Ms. Pac-Man was a success. It had everything that fans enjoyed about Pac-Man, but it was also the first female playable character in arcade games. Both women and men enjoyed playing Ms. Pac-Man, and soon become as iconic as Pac-Man himself.
 After this success, Midway continued to churn out more unauthorized sequels of Pac-Man; Baby Pac-Man, Pac-Man Plus and a pinball called Jr. Pac-Man, but none of them reached the popularity of Ms. Pac-Man.
 
 ###Namco.
@@ -40,7 +40,7 @@ Due to the popularity of the game, Namco kept Ms. Pac-Man going on making her an
 ###Differences between Pac-Man and Ms. Pac-Man.
 Differences from the original Pac-Man:
 - Ms. Pac-Man has four different mazes that appear in different colors schemes.
-- Three of the mazes (1st, 2nd,4th) have two sets of tunnels, the original Pac-Man only has one.
+- Three of the mazes (1st, 2nd,4th) have two sets of tunnels, the original Pac-Man has only one.
 - The walls have a slid color so it is easier for the novice players to see where the paths around the mazes are.
 - The movement of the Ghosts are different and include a semi-random movement so players can’t use patterns to complete the levels.
 - Instead of appearing in the center of the maze, fruits bounce randomly around the maze, entering and leaving (if not eaten) through the tunnels.
@@ -92,6 +92,7 @@ Pac-Man leads Inky and Ms. Pac-Man leads Pinky. Soon, the two Pac-Men are about 
 
 2.The Chase (from Ms. Pac-Man)
 Pac-Man and Ms. Pac-Man chase each other across the screen over and over. After three turns, they both rapidly run from left to right and right to left. (Played after round 5)
+
 3.Junior (from Ms. Pac-Man)
 Pac-Man and Ms. Pac-Man gradually wait for a stork, who flies overhead with a little blue bundle. The stork drops the bundle, which falls to the ground in front of Pac-Man and Ms. Pac-Man, and finally opens up to reveal a tiny Pac-Man. (Played after rounds 9, 13, and 17)
 
