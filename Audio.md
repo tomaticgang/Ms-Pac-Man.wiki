@@ -6,7 +6,7 @@ ACT 1 – They meet music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-i-t
 
 ACT 2 - The chase Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-ii-the-chase-music](https://soundcloud.com/elliotjb/ms-pac-man-act-ii-the-chase-music)
 
-Act 3 – Junior Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-iii-junior-music](https://soundcloud.com/elliotjb/ms-pac-man-act-iii-junior-music)
+ACT 3 – Junior Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-iii-junior-music](https://soundcloud.com/elliotjb/ms-pac-man-act-iii-junior-music)
 
 ###FX:
 
