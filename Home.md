@@ -1,4 +1,4 @@
-#Welcome to the Oficial Ms. Pac Man wiki!
+#Welcome to the Oficial Ms. Pac-Man Wiki.
 
 
 ![](http://arcarc.xmission.com/Arcade%20by%20Title/Ms%20Pacman/MsPac_mini_(caberet).jpg)
