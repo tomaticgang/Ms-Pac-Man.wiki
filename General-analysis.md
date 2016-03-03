@@ -1,6 +1,6 @@
 ##Genre
 
-Ms. Pac-Man genre is an arcade game where you go throght different mazes, where you can find four ghosts that can kill.
+Ms. Pac-Man genre is an arcade game where you go throght different mazes, where you can find four ghosts that can kill you.
 
 ##History
 
