@@ -1,4 +1,4 @@
-Sounds:
+###Sounds:
 
 Start: - [https://soundcloud.com/elliotjb/mspacmanstart](https://soundcloud.com/elliotjb/mspacmanstart)
 
@@ -8,7 +8,7 @@ ACT 2 - The chase Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-ii-th
 
 Act 3 – Junior Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-iii-junior-music](https://soundcloud.com/elliotjb/ms-pac-man-act-iii-junior-music)
 
-FX:
+###FX:
 
 Death: - [https://soundcloud.com/elliotjb/mspacmandied](https://soundcloud.com/elliotjb/mspacmandied)
 
