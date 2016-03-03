@@ -12,6 +12,7 @@ Act 3 – Junior Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-iii-ju
 
 Death: - [https://soundcloud.com/elliotjb/mspacmandied](https://soundcloud.com/elliotjb/mspacmandied)
 
+Extra Life - [https://soundcloud.com/elliotjb/sound-extra-life](https://soundcloud.com/elliotjb/sound-extra-life)
 Sound Movement eat coin: - [https://soundcloud.com/elliotjb/sonido-comiendo-monedas-con-sonido-movimiento](https://soundcloud.com/elliotjb/sonido-comiendo-monedas-con-sonido-movimiento)
 
 Sound Movement without eat: - [https://soundcloud.com/elliotjb/sonido-movimeinto-sin-comer](https://soundcloud.com/elliotjb/sonido-movimeinto-sin-comer)
