@@ -17,7 +17,7 @@ One trick from her, is that if she is not eating any pellets she moves faster an
 #####Blinky
 The red ghost, known as Shadow. His home is in the corner of top-right. He’s one of the most aggressive and dangerous ghost, despite this, he’s one of the easiest to dodge, thanks to his predictable movements. 
 At the first five seconds of any maze, he follows a random path that doesn’t care of the actions taken by the player. After this, he will try to reach Ms. Pac-Man taking the shortest route between him and Ms. Pac-Man.
-![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/358x402/6b6b311e16b75fff8a477f0ac5d9df0c/Blinky.jpg width=20 height=100)
+![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/358x402/6b6b311e16b75fff8a477f0ac5d9df0c/Blinky.jpg)
 #####Pinky
 The pink one, she is also knows as Speedy. She’s very crafty and harmless. Her movements are not simple to predict and she can make decisions so quickly. She will try to head her off at the pass, anticipating the place that Ms. Pac-Man is going. His home is on the corner of top-right, like Blinky’s home. She also has in common with him that he follows a random path the first five seconds on any maze.
 
