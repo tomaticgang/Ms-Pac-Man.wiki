@@ -1,4 +1,4 @@
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Pac_Man.svg/250px-Pac_Man.svg.png)### Gameplay
+### Gameplay
 
 Ms. Pac-Man is not so far from her partner, Pac-Man, although she has some important changes that affect the gameplay, the main goal is the same. 
 Basically the player needs to eat all the pellets from the maze. When all pellets are eaten, the player goes to the next level. There are four enemies with different behaviour, which are moving around the maze, trying to kill Ms.Pac-Man. If a ghost catch Ms.Pac-Man a player life is lost. When you lose the four lifes the game ends. You get an extra life at 10,000 points.
@@ -11,6 +11,7 @@ One of the main the difference on the gameplay in Ms.Pac-Man, is that the behavi
 Like her boyfriend, he has a giant mouth, but she’s more stylized, she has lipstick, eye shadow, red hair bow and even a freckle. 
 Her only goal in the game is to eat all the pellets from the maze to complete the level. She must try to avoid all the ghost, as they will remove a player life if the ghost touch the player, unless she has the power-up, that afraid the ghost and let Ms. Pac-Man eat them.
 One trick from her, is that if she is not eating any pellets she moves faster and she is also more faster turning around corners than the ghosts.
+http://imgur.com/hHAkfQm
 
 
 
