@@ -11,7 +11,15 @@ One of the main the difference on the gameplay in Ms.Pac-Man, is that the behavi
 Like her boyfriend, he has a giant mouth, but she’s more stylized, she has lipstick, eye shadow, red hair bow and even a freckle. 
 Her only goal in the game is to eat all the pellets from the maze to complete the level. She must try to avoid all the ghost, as they will remove a player life if the ghost touch the player, unless she has the power-up, that afraid the ghost and let Ms. Pac-Man eat them.
 One trick from her, is that if she is not eating any pellets she moves faster and she is also more faster turning around corners than the ghosts.
-http://imgur.com/hHAkfQm
+![](http://imgur.com/Ds0PHU3)
+![](http://imgur.com/hHAkfQm)
+####Non-Player Characters
+
+#####Blinky
+The red ghost, known as Shadow. His home is in the corner of top-right. He’s one of the most aggressive and dangerous ghost, despite this, he’s one of the easiest to dodge, thanks to his predictable movements. 
+At the first five seconds of any maze, he follows a random path that doesn’t care of the actions taken by the player. After this, he will try to reach Ms. Pac-Man taking the shortest route between him and Ms. Pac-Man.
+![](http://imgur.com/XkteRmg)
+
 
 
 
