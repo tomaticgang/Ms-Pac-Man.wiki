@@ -27,7 +27,7 @@ The green one. He is the most complicated monster, due to his complex behaviour.
 #####Sue
 She has replace Clyde from the original Pac-Man, she’s the orange one.  She is predictable, her movements are not random,  and she follows a predetermined course that only depends from the position of Ms. Pac-Man. If she’s too far, he will take the behaviour of blinky, and when she’s too close, she will heading back. The first five seconds of every maze do the same thing that Inky does.
 
-                                        ![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/150x157/cb5f3b1692ed8c898dbf4b5569fe26e9/Clydeeghost.png)
+![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/150x157/cb5f3b1692ed8c898dbf4b5569fe26e9/Clydeeghost.png)
 
 
 #####Scared Ghosts
