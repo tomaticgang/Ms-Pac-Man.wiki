@@ -51,8 +51,7 @@ When the map is loaded, ghosts appear in the center of the screen, 3 and 1 in th
 
 ### ACT 1
 
-They Meet (from Ms. Pac-Man) Pac-Man leads Inky and Ms. Pac-Man leads Pinky.
-Link to the video:[ACT 1](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Videos/Desktop%2003.06.2016%20-%2015.20.45.02.mp4)
+* They Meet, Link to the video:[ACT 1](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Videos/Desktop%2003.06.2016%20-%2015.20.45.02.mp4)
 
 ![](https://raw.githubusercontent.com/tomaticgang/Ms-Pac-Man/master/Wiki%20Images/ACT_1.PNG)
 
@@ -64,5 +63,7 @@ Link to the video:[ACT 1](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Wiki%20Images/ACT_2.PNG)
 
 ### ACT 3
+* Junior, Link to the video:
+[ACT 3](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Videos/Desktop%2003.06.2016%20-%2015.22.21.04.mp4)
 
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Wiki%20Images/ACT_3.PNG)
