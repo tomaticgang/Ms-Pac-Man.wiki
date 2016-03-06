@@ -3,7 +3,7 @@
 
 ## Art Level.
 ###Level 1.
-![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Sprites-Artlevel/Nivel2final.jpg?raw=true)
+![](http://cdn.wikimg.net/strategywiki/images/c/c3/MPM_Maze1.jpg?raw=true)
 
 ###Level 2.
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Sprites-Artlevel/Nivel2final.jpg?raw=true)
