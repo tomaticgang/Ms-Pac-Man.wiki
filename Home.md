@@ -17,26 +17,26 @@ Ms. Pac-Man is an arcade video game from the Golden Age. It was produced by Illi
 
 * QA responsible member & Account Github:
 
-  - Arnau Morgado, [Github/ArnauMorgado](https://github.com/morgadoCV)
+  - **Arnau Morgado**, [Github/ArnauMorgado](https://github.com/morgadoCV)
 
 
 * Management responsible member & Account Github
 
-  - Elliot Jimenez, [Github/ElliotJimenez](https://github.com/elliotjb)
+  - **Elliot Jimenez**, [Github/ElliotJimenez](https://github.com/elliotjb)
 
 
 * Programming responsible member & Account Github:
 
-  - Albert Llopart, [Github/AlbertLlopart](https://github.com/albertllopart)
+  - **Albert Llopart**, [Github/AlbertLlopart](https://github.com/albertllopart)
 
 
 * Programming responsible member & Account Github:
 
-  - Gerard Gil, [Github/GerardGil](https://github.com/Gerard346)
+  - **Gerard Gil**, [Github/GerardGil](https://github.com/Gerard346)
 
 
 * Artist responsible member & Account Github:
-  - Alfonso Sanchez, [Github/AlfonsoSanchez](https://github.com/AlfonsoSanchez)
+  - **Alfonso Sanchez**, [Github/AlfonsoSanchez](https://github.com/AlfonsoSanchez)
 
 
 ###Content
