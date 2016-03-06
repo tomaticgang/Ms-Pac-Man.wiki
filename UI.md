@@ -45,3 +45,8 @@ When the map is loaded, ghosts appear in the center of the screen, 3 and 1 in th
 
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Wiki%20Images/UI_4.PNG)
 
+
+### ACT 1
+
+![](https://raw.githubusercontent.com/tomaticgang/Ms-Pac-Man/master/Wiki%20Images/ACT_1.PNG)
+
