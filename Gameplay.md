@@ -17,7 +17,7 @@ One trick from her, is that if she is not eating any pellets she moves faster an
 #####Blinky
 The red ghost, known as Shadow. His home is in the corner of top-right. He’s one of the most aggressive and dangerous ghost, despite this, he’s one of the easiest to dodge, thanks to his predictable movements. 
 At the first five seconds of any maze, he follows a random path that doesn’t care of the actions taken by the player. After this, he will try to reach Ms. Pac-Man taking the shortest route between him and Ms. Pac-Man.
-![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/358x402/6b6b311e16b75fff8a477f0ac5d9df0c/Blinky.jpg)
+
 #####Pinky
 The pink one, she is also knows as Speedy. She’s very crafty and harmless. Her movements are not simple to predict and she can make decisions so quickly. She will try to head her off at the pass, anticipating the place that Ms. Pac-Man is going. His home is on the corner of top-right, like Blinky’s home. She also has in common with him that he follows a random path the first five seconds on any maze.
 
@@ -26,7 +26,7 @@ The green one. He is the most complicated monster, due to his complex behaviour.
 
 #####Sue
 She has replace Clyde from the original Pac-Man, she’s the orange one.  She is predictable, her movements are not random,  and she follows a predetermined course that only depends from the position of Ms. Pac-Man. If she’s too far, he will take the behaviour of blinky, and when she’s too close, she will heading back. The first five seconds of every maze do the same thing that Inky does.
-![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/242x238/00cb13c0337746a16333bb2e0234cfca/Clydeeghost.png)
+
 
 #####Scared Ghosts
 When Ms. Pac-Man take one of the four power-ups that has every maze, the ghosts will turn blue, enabling her to eat all the ghosts, for a short period of time. The higher is the level, less time ghost will become blue. If the player eats consecutively ghosts, he will earn, 200, 400, 800 and 1600 if you eat all them.
@@ -39,4 +39,4 @@ When Ms. Pac-Man take one of the four power-ups that has every maze, the ghosts 
 
 ### Controls
 
-The controls are really simple. Originally the player had 2 buttons to decide whether he wanted to play single player or multiplayer and a Joystick to decide which direction to go during gameplay. Our version will use the number 1 and 2 keys on the keyboard to make that decision, the enter key to add coins and the arrow keys on the keyboard to move instead.![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/358x402/6b6b311e16b75fff8a477f0ac5d9df0c/Blinky.jpg)
+The controls are really simple. Originally the player had 2 buttons to decide whether he wanted to play single player or multiplayer and a Joystick to decide which direction to go during gameplay. Our version will use the number 1 and 2 keys on the keyboard to make that decision, the enter key to add coins and the arrow keys on the keyboard to move instead.![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/1943x1359/b23c05e0b9a2c672fd130a95f5dd7eab/GameplayMSpacman-3.jpg)
