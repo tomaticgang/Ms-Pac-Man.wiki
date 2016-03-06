@@ -2,7 +2,7 @@
 
 Start: - [https://soundcloud.com/elliotjb/mspacmanstart](https://soundcloud.com/elliotjb/mspacmanstart)
 
-ACT 1 – They meet music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-i-they-meet-music](https://soundcloud.com/elliotjb/ms-pac-man-act-i-they-meet-music)
+ACT 1 – They meet music: - [https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Music%26Sounds/Ms%20Pac-Man%20-%20Act%20I%20They%20Meet%20Music.au](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Music%26Sounds/Ms%20Pac-Man%20-%20Act%20I%20They%20Meet%20Music.au)
 
 ACT 2 - The chase Music: - [https://soundcloud.com/elliotjb/ms-pac-man-act-ii-the-chase-music](https://soundcloud.com/elliotjb/ms-pac-man-act-ii-the-chase-music)
 
