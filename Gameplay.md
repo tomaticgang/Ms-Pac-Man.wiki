@@ -11,7 +11,7 @@ Like her boyfriend, he has a giant mouth, but she’s more stylized, she has lip
 Her only goal in the game is to eat all the pellets from the maze to complete the level. She must try to avoid all the ghosts, unless she has just eaten a speciall pellet that will allow her to eat them for a short period of time.
 There is a small trick that not everyone knows. If Ms Pac Man isn't eatting any pellets she will move a bit faster. This will help her dodge the ghosts.
 
-![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/358x402/3faa51e1926be8dc658eb46d44bba34d/5798457948.png)
+![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/150x168/8eca82191bff5792386fe2a6419f840d/5798457948.png)
 
 ####Non-Player Characters
 
@@ -24,12 +24,12 @@ At the first five seconds of any maze, he follows a random path that doesn’t t
 #####Pinky
 The pink one, she is also knows as Speedy. She’s very crafty and harmless. Her movements are not simple to predict and she can make decisions so quickly. She will try to head her off at the pass, anticipating the place that Ms. Pac-Man is going. His home is on the corner of top-right, like Blinky’s home. She also has in common with him that he follows a random path the first five seconds on any maze.
 
-![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/320x320/bb5fd81a90f086d49f73e5d2e969beb2/2469744-pinky.png)
+![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/150x150/0a7323bb7ddc183490ec5b94830dd20b/2469744-pinky.png)
 
 #####Inky
 The green one. He has the most complex behaviour of all ghosts. Sometimes he will move towards the player like Blinky does, or he will take the behaviour of Pinky and she will try to ambush the player and sometimes he will just walk around, like Sue does. His home is located in the bottom-right. His path at the first five seconds never varies. However in the first two mazes he spends most of the time in the box.
 
-![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/300x300/047367c370bf00c02c278a6f3eda4fd5/2469741-inky.png)
+![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/150x150/7ce3fe4e04572bb0ea1aac828c51be77/2469741-inky.png)
 
 #####Sue
 She has replace Clyde from the original Pac-Man, she’s the orange one.  She is predictable, her movements are not random,  and she follows a predetermined course that only depends of the position of Ms. Pac-Man. If she’s too far, she will take the behaviour of blinky, and when she’s too close, she will head back. During the first five seconds of every maze she will do the same thing that Inky does.
