@@ -1,6 +1,7 @@
 
 ### Analysis of each level
 + Maze 1: This maze appears on the 1st and 2nd levels of the game. It contains 4 special pellets and 220 regular pellets. On the first level, Ms Pac-Man and the ghosts will move noticeably slower. There are two sets of tunnels in this maze, which are equidistant from the center of the maze. The bonus items will enter from the top-left.
+![](http://i.imgur.com/fOuVWk1.jpg)
 
 
 + Maze 2: This maze appears on the 3rd, 4th and 5th levels of the game. It contains 4 special pellets and 240 regular pellets. There are two sets of tunnels in this maze; one in the lower half, and the other at the very top of the maze. Bonus items enter from the top-left.
