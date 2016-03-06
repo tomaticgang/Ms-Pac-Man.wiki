@@ -1,5 +1,8 @@
 # Analysis of each UI
 
+### Load sprites:
+Link to video: [Load_sprites_video](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Videos/Load_sprites_MsPacMan.mp4)
+![](https://raw.githubusercontent.com/tomaticgang/Ms-Pac-Man/master/Wiki%20Images/Load_sprites_mspacman.PNG)
 ### First Screen
 
 ![](https://github.com/tomaticgang/Ms-Pac-Man/blob/master/Wiki%20Images/UI_1.PNG)
