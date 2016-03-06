@@ -30,7 +30,7 @@ She has replace Clyde from the original Pac-Man, she’s the orange one.  She is
 
 #####Scared Ghosts
 When Ms. Pac-Man take one of the four power-ups that has every maze, the ghosts will turn blue, enabling her to eat all the ghosts, for a short period of time. The higher is the level, less time ghost will become blue. If the player eats consecutively ghosts, he will earn, 200, 400, 800 and 1600 if you eat all them.
-
+![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/1943x1359/e4f25b04330719c618a05c8fa16ecaef/GameplayMSpacman-3.jpg)
 
 
 
@@ -39,4 +39,4 @@ When Ms. Pac-Man take one of the four power-ups that has every maze, the ghosts 
 
 ### Controls
 
-The controls are really simple. Originally the player had 2 buttons to decide whether he wanted to play single player or multiplayer and a Joystick to decide which direction to go during gameplay. Our version will use the number 1 and 2 keys on the keyboard to make that decision, the enter key to add coins and the arrow keys on the keyboard to move instead.![](https://trello-attachments.s3.amazonaws.com/56d87c578337dab35d03121b/1943x1359/b23c05e0b9a2c672fd130a95f5dd7eab/GameplayMSpacman-3.jpg)
+The controls are really simple. Originally the player had 2 buttons to decide whether he wanted to play single player or multiplayer and a Joystick to decide which direction to go during gameplay. Our version will use the number 1 and 2 keys on the keyboard to make that decision, the enter key to add coins and the arrow keys on the keyboard to move instead.
