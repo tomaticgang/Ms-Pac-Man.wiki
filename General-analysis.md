@@ -102,7 +102,7 @@ Pac-Man and Ms. Pac-Man gradually wait for a stork, who flies overhead with a li
 
 
 
-###Biblio.
+###Bibliography.
 All checked between (02/25/16-02/28/16).
 http://classicgames.about.com/od/arcadegames/p/Pac-Man-The-Most-Important-Video-Game-Of-All-Time.htm
 http://classicgames.about.com/od/history/tp/GhostMonstersAutopsy.htm
